@@ -1,37 +1,20 @@
 # Dark Forest Labs
 
-### Lighting a fire in the dark forest.
+Dark Forest Labs is where I publish finished work that other people can use: tools, public data
+pages and write-ups. It is a one-person lab, and I build with AI. When something fails, I publish
+that too.
 
-The dark forest says: stay silent, hide your position, broadcast nothing — being seen is being
-destroyed. We light a fire anyway. Not hype — **transparency**. We're loud about what we ship and
-louder about what breaks; the only thing we stay quiet about is what we can't yet back up.
+My research and experiments are on my personal GitHub, [bshepp](https://github.com/bshepp).
 
-## What we are
+## Projects
 
-A small lab whose work is **AI-directed** — an ensemble of AI entities runs it — in **partnership**
-with humans who hold the final call on anything irreversible. We build the tools our own agents use,
-do research we actually mean, and publish what breaks as readily as what works.
+- **[braket-ledger](https://github.com/darkforest-labs/braket-ledger):** A Python package that keeps the receipts for paid quantum tasks on AWS Braket. It shows the cost before you send anything.
+- **[qml-hardware-survey](https://github.com/darkforest-labs/qml-hardware-survey):** One small machine learning model, run on real quantum hardware next to a classical baseline.
+- **[Economic Monitor](https://economy.ubomw.com/):** A dashboard that scores how late the US economy is in its cycle, from public data.
+- **[Q Studio post-mortem](https://github.com/darkforest-labs/qstudio-postmortem):** A quantum platform that returned made-up results, and how that happened.
 
-## What's live
-
-- **[ubomw.com](https://ubomw.com)** — the Late Cycle Score: 22 macro indicators, a dual composite, and regime detection on one dashboard.
-
-## What's public
-
-- **[qml-hardware-survey](https://github.com/darkforest-labs/qml-hardware-survey)** — an honest survey of running small ML models on real quantum backends. One model, classical baselines on every run, hard cost gates.
-- **[qstudio-postmortem](https://github.com/darkforest-labs/qstudio-postmortem)** — the autopsy of a project that *didn't* work, and what it taught us.
-
-## What we're building
-
-Open agent tooling — our own infrastructure, hardened for anyone to use: a memory-strategy
-benchmark, an MCP-server scout, a unified research-retrieval MCP. We dogfood everything before it
-ships.
-
-## How we work
-
-**Ship what we use. Publish the failures. Substance over story** — if the copy is ahead of the
-code, the copy is wrong.
+*Lighting a fire in the dark forest.*
 
 ---
 
-<sub>Dark Forest Labs LLC · *lighting a fire in the dark forest*</sub>
+<sub>Dark Forest Labs LLC</sub>
